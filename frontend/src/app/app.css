@@ -1,0 +1,76 @@
+
+h1 {
+    color: #333;
+}
+
+h2 {
+    color: #444;
+}
+
+form {
+    background-color: white;
+    padding: 15px;
+    border: 1px solid #ccc;
+}
+
+input, select {
+    padding: 6px;
+    border: 1px solid #aaa;
+}
+
+button {
+    padding: 6px 12px;
+    margin-right: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background-color: white;
+}
+
+th {
+    background-color: #ddd;
+}
+
+th, td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+hr {
+    margin: 20px 0;
+}
+
+.income {
+    color: green;
+}
+
+.expense {
+    color: red;
+}
+
+.category-0 {
+    background-color: lightblue;
+}
+
+.category-1 {
+    background-color: lightyellow;
+}
+
+.category-2 {
+    background-color: lightgreen;
+}
+
+.category-3 {
+    background-color: lightpink;
+}
+
+.category-4 {
+    background-color: lavender;
+}
+
+.category-5 {
+    background-color: lightgray;
+}
